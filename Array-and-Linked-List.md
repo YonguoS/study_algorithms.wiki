@@ -18,3 +18,6 @@
 ```
 2. 移动零（https://leetcode-cn.com/problems/move-zeroes/）   
 核心思想是先把非0的元素归位，最后剩余的位置补0即可。
+
+爬楼梯（https://leetcode-cn.com/problems/climbing-stairs/）   
+核心思想是思考推導公式，并以合适的方法实现（傻递归不可取）。
