@@ -16,3 +16,5 @@
                 l += 1
         return max_area
 ```
+2. 移动零（https://leetcode-cn.com/problems/move-zeroes/）   
+核心思想是先把非0的元素归位，最后剩余的位置补0即可。
